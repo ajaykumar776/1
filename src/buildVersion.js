@@ -1,0 +1,1 @@
+export const BUILD_VERSION = 'v0.5.3';

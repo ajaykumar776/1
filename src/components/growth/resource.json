@@ -1,0 +1,527 @@
+{
+    "status": true,
+    "message": "Resources retrieved successfully",
+    "code": 200,
+    "response": {
+        "resources": [
+            {
+                "_id": "6702abd76e922c92b5ac9116",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/cover-image/resources/5b341016-37b0-4927-a569-12ce306434f0.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/cover-image/resources/5b341016-37b0-4927-a569-12ce306434f0.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/cover-image/resources/5b341016-37b0-4927-a569-12ce306434f0.png"
+                },
+                "category_ID": [
+                    "67013f2a83a40920a24820ec"
+                ],
+                "bundle_ID": [
+                    "67028dd2fe41351299718e9d"
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/resources/files/b8aea71d-dc5a-4835-bc0b-bfdfd98c2113-Appraisal%20System%20Steps.pdf",
+                "title": "Resource Title",
+                "fileType": "application",
+                "description": "Resource Description",
+                "keyTakeaways": [
+                    {
+                        "text": "another Keytake away"
+                    }
+                ],
+                "createdAt": "2024-10-06T15:25:11.234Z",
+                "updatedAt": "2024-10-16T06:38:42.580Z",
+                "__v": 11,
+                "text": "What is Lorem Ipsum?\nLorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\n\nWhy do we use it?\nIt is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).\n\n\nWhere does it come from?\nContrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32.\n\nThe standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from \"de Finibus Bonorum et Malorum\" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.\n\nWhere can I get some?\nThere are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.",
+                "pdf_text": "Sample: for Scientific Salary Appraisal Sample: for Scientific Salary Appraisal Sample: for Scientific Salary Appraisal Sample: for Scientific Salary Appraisal Weightage of Each Parameter:\\nTeam Member: Vivek\\nRole: Tele Marketer\\nCurrent Salary: Rs.20,000/ - per month\\n1. Clarity to be \\ngiven during the \\nstart of a Financial \\nYear\\nParameters of Appraisal and Goal in each Parameter\\n• Results:\\n• Skill & Knowledge Growth:\\n• Attitude Fitment: 10 attributes\\nWeightage of each Parameter in the Appraisal:\\n200 meetings in the year\\n12 attributes\\nResults: 75%, \\nSkills & Knowledge: 15%, \\nAttitude Fitment: 10%\\n2. Review & \\nFeedback \\nthrough the \\nYear\\nMonthly 1to1 with Manager\\no Review Results\\no Provide Balanced, Specific and \\nRespectful Feedback on Results, \\nAttitude, Skills and Knowledge \\n3. End of the \\nFinancial \\nYear\\nAppraisal Budget Clarity based on Business \\nPerformance of Last Year, Cash Flow \\nSituation and Future Potential of Business:\\no Optimistic: 20% +\\no Moderate: 10% to 20%\\no Conservative: 5% to 9%\\nAssuming Optimistic: 20%\\n(20% of Rs.20,000/ - = Rs.4,000/ - Appraisal \\nBudget)\\n4. Calculating \\nthe  Appraisal\\nCalculating the Appraisal based on Budget \\nof Rs.4,000/ - :\\nParameter 1: Results (Weightage 75%)\\no Rs.4,000/ - Budget x 75% Weightage = \\nRs.3,000/ -\\no Results Goal: 200 meetings\\no Actual Performance: 170 meetings\\no 170/200 x 100 = 85%\\no 85% Performance x Rs.3,000/ - = \\nRs.2,550/ -\\n4. Calculating \\nthe  Appraisal\\nParameter 2: Skill & Knowledge Growth (Weightage 15%)\\no Rs.4,000/ - Budget x 15% Weightage = Rs.600/ -\\no Skill & Knowledge Growth: 12 attributes\\no Growth Demonstrated: 9 attributes\\no 9/12 x 100 = 75%\\no 75% Accomplishment x Rs.600/ - = Rs.450/ -\\nParameter 3: Attitude Fitment (Weightage 10%)\\no Rs.4,000 Budget x 10% Weightage = Rs.400/ -\\no Attitude Fitment: 10 attributes\\no Fitment Demonstrated: 10 attributes\\no 10/10 x 100 = 100%\\no 100% Accomplishment x Rs.400/ - = Rs.400/ -\\nSalary Post Appraisal:\\nRs.20,000/ - + Rs.2,550/ - + Rs.450/ - + Rs.400/ - =  \\nRs.23,400/ -\\no Individual Contributor: \\n75 - 15 - 10\\no TL/Manager: 60 - 15 - 25",
+                "category_name": "Marketing"
+            },
+            {
+                "_id": "67223e312078e5f26b885d0a",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/fc578209-2971-4f12-b992-e3d0dec91ea8_5THINGS%20TO%20GET...png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/fc578209-2971-4f12-b992-e3d0dec91ea8_5THINGS%20TO%20GET...png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/fc578209-2971-4f12-b992-e3d0dec91ea8_5THINGS%20TO%20GET...png"
+                },
+                "title": "5 Things To Get Right Before You Start Marketing",
+                "description": "Before diving into the complexities of marketing strategies and campaigns, it's critical for businesses to establish a solid foundation. \"5 Things To Get Right Before You Start Marketing\" provides a strategic approach to preparing your business for effective marketing. This guide outlines essential elements that need to be in place to ensure marketing efforts are efficient and yield the highest returns on investment.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Business Model Clarity: Define your target customer clearly using demographic and psychographic data to focus your marketing efforts."
+                    },
+                    {
+                        "text": "Right Products and Services: Ensure your offerings meet the needs and desires of your target audience to stay competitive."
+                    },
+                    {
+                        "text": "Optimal Distribution Channels: Select the most effective distribution model—direct, distributorship, or franchise—to reach your customers."
+                    },
+                    {
+                        "text": "Specific Marketing Goals: Establish clear, practical goals for revenue and marketing to direct and measure your efforts effectively"
+                    },
+                    {
+                        "text": "Strategic Resources: Develop and utilize the right strategies, systems, and skills to maximize lead generation with minimal effort."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/f77a9190-c7c1-4b97-a23d-f3984e298b41_5+Things+To+Get+Right+Before+You+Start+Marketing.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "EFMgAd",
+                "bubble_id": "1713515761000x774986555260928000"
+            },
+            {
+                "_id": "67234d622078e5f26b885d0b",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/752ba5d3-cd4e-4b09-a932-cd4af302f68d_5%20ts%20for.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/752ba5d3-cd4e-4b09-a932-cd4af302f68d_5%20ts%20for.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/752ba5d3-cd4e-4b09-a932-cd4af302f68d_5%20ts%20for.png"
+                },
+                "title": "5 Ts for Consistent Growth",
+                "description": "Achieving consistent growth in business requires more than just sporadic effort; it demands a focused and strategic approach. \"5 Ts for Consistent Growth\" introduces a foundational model for business owners to enhance their operational consistency and, consequently, their business growth. This guide details the critical components—Time, Talent, Tactics, Tracking, and Traction—that are essential for fostering a reliable and sustainable business environment.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Time Focus: Allocate sufficient time for critical business activities by delegating tasks effectively."
+                    },
+                    {
+                        "text": "Talent: Hire the right people who align with your business goals to drive efficiency and success."
+                    },
+                    {
+                        "text": "Tactics: Implement robust strategies that lead to consistent and positive outcomes."
+                    },
+                    {
+                        "text": "Tracking: Monitor progress to align with goals and improve financial predictability."
+                    },
+                    {
+                        "text": "Traction: Balance the first four Ts to achieve the desired results and maintain competitive advantage"
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/2340fe11-c15c-4dbf-b56a-81479e81d8d6_5+Ts+for+Consistent+growth.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "clpuXp",
+                "bubble_id": "1713516055271x880208870255886300"
+            },
+            {
+                "_id": "67234d7a2078e5f26b885d0c",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/8c4b0661-c070-458c-97ea-c1e5cf25b387_6%20tips%20to%20build.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/8c4b0661-c070-458c-97ea-c1e5cf25b387_6%20tips%20to%20build.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/8c4b0661-c070-458c-97ea-c1e5cf25b387_6%20tips%20to%20build.png"
+                },
+                "title": "6 Tips to Build a High Performance Team",
+                "description": "Building a high-performance team is essential for any business that aims to operate efficiently and grow steadily. \"6 Tips to Build a High Performance Team\" outlines practical strategies for entrepreneurs to develop a team that not only meets but exceeds performance expectations. By ensuring your team is well-equipped, motivated, and respected, you can significantly enhance productivity and workplace morale.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Recruit the Right People: Prioritize hiring individuals with the right attitude, skills, and knowledge."
+                    },
+                    {
+                        "text": "Role Clarity: Define roles and responsibilities clearly to avoid confusion and ensure focus."
+                    },
+                    {
+                        "text": "Remunerate Well: Provide competitive compensation to keep team members focused on their roles."
+                    },
+                    {
+                        "text": "Review Consistently: Conduct regular performance reviews to ensure alignment with goals and foster improvement."
+                    },
+                    {
+                        "text": "Respect and Recognize: Cultivate a respectful culture and recognize outstanding performance to motivate and retain talent."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/e0aa1886-c5a5-4f7b-ba5d-cafbdfe847b1_6+Tips+to+build+a+high+performance+team.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "apabTP",
+                "bubble_id": "1713516240231x494425651204849660"
+            },
+            {
+                "_id": "67234d992078e5f26b885d0d",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/e7de0dda-be2c-4c46-9091-33e0f310fc08_Ultimate%20ds.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/e7de0dda-be2c-4c46-9091-33e0f310fc08_Ultimate%20ds.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/e7de0dda-be2c-4c46-9091-33e0f310fc08_Ultimate%20ds.png"
+                },
+                "title": "6 Ultimate Ds Every Business Owner Needs to Learn",
+                "description": "For business owners, mastering specific core competencies is essential for driving success and growth. The \"6 Ultimate Ds Every Business Owner Needs to Learn\" guide focuses on six key areas, or \"Ds,\" that are crucial for developing a successful business. These skills are tailored to enhance understanding, improve operational efficiency, and ensure that business owners can lead their ventures to success effectively.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Domain-Related Skills: Master the core aspects of your specific business sector to enhance your product or service delivery."
+                    },
+                    {
+                        "text": "Design Skills: Develop skills to design scalable and profitable business models and reach the right customers efficiently."
+                    },
+                    {
+                        "text": "Distribution Skills: Learn to effectively distribute your products or services to enhance visibility and increase market reach."
+                    },
+                    {
+                        "text": "Delivery Skills: Set up efficient processes for delivering products and services that enhance customer satisfaction."
+                    },
+                    {
+                        "text": "Data Analysis Skills: Utilize data effectively to make informed decisions and steer your business in the right direction."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/a82bc6e2-1a01-42bb-b9a2-b266c5d6667d_6+Ultimate+Ds+Every+Business+Owner+Needs+To+Learn.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "rlDsPL",
+                "bubble_id": "1713516889549x253099081484206080"
+            },
+            {
+                "_id": "67234dac2078e5f26b885d0e",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/de107532-98ac-4a04-b5ed-593cd8682fae_7%20wrong%20sales.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/de107532-98ac-4a04-b5ed-593cd8682fae_7%20wrong%20sales.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/de107532-98ac-4a04-b5ed-593cd8682fae_7%20wrong%20sales.png"
+                },
+                "title": "7 Wrong Sales Mindsets That You Must Avoid In Business",
+                "description": "Sales success is significantly influenced by the mindset of the salesperson. The guide \"7 Wrong Sales Mindsets That You Must Avoid In Business\" highlights common misconceptions that can hinder a sales team's effectiveness and overall business growth. Addressing these mindsets is crucial for developing a proactive and customer-focused sales strategy",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Proactive Follow-Up: Consistently following up with potential clients demonstrates interest and reliability, not annoyance."
+                    },
+                    {
+                        "text": "Active Selling Required: No product sells itself; effective marketing and clear communication of value are crucial."
+                    },
+                    {
+                        "text": "Set Clear Goals: Goals provide direction and motivation, helping to measure progress and drive sales efforts."
+                    },
+                    {
+                        "text": "Selling is Helping: Focus on understanding and meeting customer needs rather than just pushing products."
+                    },
+                    {
+                        "text": "Differentiate Marketing and Sales: Recognize that marketing generates interest and sales convert that interest into transactions; both require distinct strategies"
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/6e55eec6-4d97-400a-b499-274c94f54be8_7+Wrong+Sales+Mindsets+That+You+Must+Avoid+In+Business.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "LRKLIn",
+                "bubble_id": "1713517064726x126428187526955000"
+            },
+            {
+                "_id": "67234db42078e5f26b885d0f",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/b9059ec9-5fcb-4c12-957d-0b18ecf72152_4%20different%20ways%20to.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/b9059ec9-5fcb-4c12-957d-0b18ecf72152_4%20different%20ways%20to.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/b9059ec9-5fcb-4c12-957d-0b18ecf72152_4%20different%20ways%20to.png"
+                },
+                "title": "4 Different Ways to Innovate Your Business",
+                "description": "This ebook presents an essential guide on various innovative strategies that businesses can employ to stay competitive and relevant in today's fast-evolving market. It provides an in-depth exploration of four pivotal innovation approaches that can transform and propel businesses forward.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Empower Through Technology: Utilize advanced technology to enhance efficiency and customer service"
+                    },
+                    {
+                        "text": "Enhance Operational Efficiencies: Streamline processes to reduce costs and improve service quality."
+                    },
+                    {
+                        "text": "Cultivate a Creative Culture: Build an innovative workplace that encourages creative contributions."
+                    },
+                    {
+                        "text": "Develop Strategic Partnerships: Form alliances to access new markets, technologies, and resources."
+                    },
+                    {
+                        "text": "Drive Sustainable Growth: Emphasize continuous innovation for long-term success."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/dcd82d73-adbc-4433-ad35-29676ef09dc1_4%20different%20ways%20to%20innovate%20your%20business.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "tkYWxY",
+                "bubble_id": "1713517228059x901849008296427500"
+            },
+            {
+                "_id": "67234dc92078e5f26b885d10",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/59f044b7-c94e-4991-9953-abbf823efb2e_4%20proven%20ways.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/59f044b7-c94e-4991-9953-abbf823efb2e_4%20proven%20ways.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/59f044b7-c94e-4991-9953-abbf823efb2e_4%20proven%20ways.png"
+                },
+                "title": "4 Proven Ways Every Business Can Sell Well",
+                "description": "This ebook elucidates four established methods that can significantly enhance a business's sales performance. It dives into tactics that build trust and loyalty between customers and your products or services, thereby expanding your customer base and market reach.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Understand Customer Psychology: Know your customers' needs and desires to improve your sales strategy."
+                    },
+                    {
+                        "text": "Share Impactful Stories: Use success stories to build confidence and showcase your problem-solving capabilities."
+                    },
+                    {
+                        "text": "Provide Assurances: Build trust by assuring quality and reliability in your offerings."
+                    },
+                    {
+                        "text": "Empower Decision-Making: Encourage customers to make decisions quickly by fostering a trusting relationship."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/0ddcb54b-8286-4e3c-8c70-fddadb7132b2_4+Proven+ways+Every+Business+Can+Sell+Well.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "iuCPlJ",
+                "bubble_id": "1713517416159x152549626862632960"
+            },
+            {
+                "_id": "67234de82078e5f26b885d11",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/4783a885-f777-441b-9b09-9f3a5abbcc18_4%20Ts%20of%20investing.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/4783a885-f777-441b-9b09-9f3a5abbcc18_4%20Ts%20of%20investing.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/4783a885-f777-441b-9b09-9f3a5abbcc18_4%20Ts%20of%20investing.png"
+                },
+                "title": "4 Ts of Investing",
+                "description": "This guide breaks down the '4 Ts'—talented team, traction, tools and technology, and training—as crucial investment areas for maximizing business income. It provides a framework for business owners to effectively allocate resources for sustained growth.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Invest in Talent: Secure skilled professionals to drive your business forward."
+                    },
+                    {
+                        "text": "Increase Traction: Utilize marketing and sales to amplify your reach and visibility."
+                    },
+                    {
+                        "text": "Upgrade Technology: Invest in tools that enhance efficiency and productivity."
+                    },
+                    {
+                        "text": "Focus on Training: Develop skills and knowledge to overcome business challenges and boost performance."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/6d6fb00a-3e74-4e72-ad07-2da4f5dfaa68_4+Ts+of+investing.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "TIwbpj",
+                "bubble_id": "1713517771926x753834092719505400"
+            },
+            {
+                "_id": "67234e122078e5f26b885d12",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/8a00f84c-a97c-453b-9def-28b5eacda5f7_5%20proven%20hacks.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/8a00f84c-a97c-453b-9def-28b5eacda5f7_5%20proven%20hacks.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/8a00f84c-a97c-453b-9def-28b5eacda5f7_5%20proven%20hacks.png"
+                },
+                "title": "5 Proven Hacks to Manage Your Time",
+                "description": "This ebook offers five strategic approaches to enhance time management, which is essential for achieving personal and professional goals. The techniques discussed aim to optimize daily routines and increase productivity.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Prioritize Effectively: Focus on tasks that align with your goals and roles."
+                    },
+                    {
+                        "text": "Plan Strategically: Allocate time blocks wisely to balance work and leisure."
+                    },
+                    {
+                        "text": "Eliminate Non-Essentials: Create a 'Stop Doing' list to focus on important tasks."
+                    },
+                    {
+                        "text": "Start Early: Leverage morning hours for increased productivity and better day management."
+                    },
+                    {
+                        "text": "Delegate Tasks: Share responsibilities to focus on growth and personal development."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/5b3bfdd6-a024-409b-9399-c48de245675e_5+proven+hacks+to+manage+your+time.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "iAaLCj",
+                "bubble_id": "1713517938319x558961086176690200"
+            },
+            {
+                "_id": "67234e1f2078e5f26b885d13",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/bd4d0187-caca-4b26-ad14-c9a87ffba705_The%207Ms.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/bd4d0187-caca-4b26-ad14-c9a87ffba705_The%207Ms.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/bd4d0187-caca-4b26-ad14-c9a87ffba705_The%207Ms.png"
+                },
+                "title": "The 7 Ms to Manage Multiple Profitable Businesses",
+                "description": "This offers a structured framework for entrepreneurs aiming to efficiently run and grow multiple ventures. This guide focuses on seven strategic elements—Management, Money, Market, Measurement, Marketing, Motivation, and Mergers & Acquisitions. It provides actionable insights and tools to optimize operations, enhance financial health, and ensure scalability across various businesses.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Management Mastery: Focus on robust management practices to handle complex operations across multiple businesses efficiently."
+                    },
+                    {
+                        "text": "Money Matters: Prioritize financial health through effective cash flow and investment management."
+                    },
+                    {
+                        "text": "Market Insights: Understand and respond to market demands and trends to align your business strategies."
+                    },
+                    {
+                        "text": "Measurement and Metrics: Utilize key performance indicators to monitor and guide business performance and growth."
+                    },
+                    {
+                        "text": "Mergers and Acquisitions: Explore growth opportunities through strategic mergers or acquisitions to expand business capabilities and market reach."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/1eae56b0-fb69-44d7-84d1-37452a8a3e14_The%207%20Ms%20to%20manage%20multiple%20profitable%20businesses.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "rgFftC",
+                "bubble_id": "1713518539221x573277700677697540"
+            },
+            {
+                "_id": "67234e3b2078e5f26b885d14",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/4d9f57ef-6ca2-43c9-b107-ea155ad38eff_how%20to%20stay.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/4d9f57ef-6ca2-43c9-b107-ea155ad38eff_how%20to%20stay.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/4d9f57ef-6ca2-43c9-b107-ea155ad38eff_how%20to%20stay.png"
+                },
+                "title": "How to Stay Motivated in Your Business",
+                "description": "This is a practical guide designed to help entrepreneurs maintain their drive and energy. It emphasizes the importance of emotional and energy management through five foundational principles. This guide challenges common misconceptions about perpetual high energy and motivation, offering realistic strategies for sustaining business momentum.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Principle of Regulation: Learn to manage your emotions effectively without suppressing them, fostering genuine emotional health."
+                    },
+                    {
+                        "text": "Principle of Focus: Direct your attention productively to influence your feelings and experiences positively."
+                    },
+                    {
+                        "text": "Principle of Environment: Surround yourself with supportive and inspiring people to enhance your motivation and energy."
+                    },
+                    {
+                        "text": "Principle of the Divine: Embrace acceptance of situations with a perspective that everything is perfect as it is, reducing stress and resistance."
+                    },
+                    {
+                        "text": "Principle of Acceptance: Acknowledge and accept your emotions to manage them better, avoiding the pitfalls of toxic positivity."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/97e73e63-a624-465f-83f2-4b7a14560547_How+to+stay+motivated+in+your+business.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "jRGTzf",
+                "bubble_id": "1713518670362x763942003633029100"
+            },
+            {
+                "_id": "67234e502078e5f26b885d15",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/45066da6-89c9-4746-8d80-ef10ded84feb_how%20to%20place.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/45066da6-89c9-4746-8d80-ef10ded84feb_how%20to%20place.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/45066da6-89c9-4746-8d80-ef10ded84feb_how%20to%20place.png"
+                },
+                "title": "How to Place the Right Price for the Product",
+                "description": "This is a comprehensive guide designed to help businesses effectively determine pricing strategies for their products. The document focuses on essential factors and methodologies that influence pricing decisions, ensuring that businesses can maximize profitability while remaining competitive in the market.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Understanding Costs: Emphasizes the importance of fully understanding both direct and indirect costs involved in product development and distribution."
+                    },
+                    {
+                        "text": "Market Analysis: Highlights the need to assess market demand, competitor pricing, and customer value perception as core elements of pricing strategy."
+                    },
+                    {
+                        "text": "Pricing Models: Discusses various pricing models and techniques, helping businesses select the most appropriate one based on their market position and business goals."
+                    },
+                    {
+                        "text": "Psychological Pricing: Explores the psychological aspects of pricing and how certain prices can influence customer buying behavior."
+                    },
+                    {
+                        "text": "Adjustment Strategies: Provides guidance on when and how to adjust prices in response to market changes, cost shifts, or strategic shifts in business direction."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/7aaa4e3c-7c32-46ee-b6da-ad9fbcafbc53_How%20to%20place%20the%20right%20Price%20for%20the%20Product.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "XbXTBU",
+                "bubble_id": "1713518853047x496599485293527000"
+            },
+            {
+                "_id": "67234e6c2078e5f26b885d16",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/42b9c3ee-edfd-4a87-8188-2fefa2ae9878_The%20best%20method.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/42b9c3ee-edfd-4a87-8188-2fefa2ae9878_The%20best%20method.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/42b9c3ee-edfd-4a87-8188-2fefa2ae9878_The%20best%20method.png"
+                },
+                "title": "How to not give feedback in 5 ways",
+                "description": "This resource is a comprehensive guide that outlines ineffective methods of providing feedback within a professional setting, as detailed in the e-book by Rajiv Talreja. This resource aims to help business owners and managers understand what constitutes poor feedback practices and how these can negatively impact employee performance and morale. By highlighting common mistakes, the guide encourages a more constructive and supportive approach to feedback that fosters growth and improvement.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Avoid Blame and Accusation: Directly blaming team members can lead to defensiveness rather than responsibility. Effective feedback should help individuals understand their areas of improvement without feeling attacked."
+                    },
+                    {
+                        "text": "Control Emotional Responses: Being angry, aggressive, or abusive can damage relationships and credibility. Maintaining a calm and respectful demeanor helps in delivering feedback that is more likely to be received positively."
+                    },
+                    {
+                        "text": "Provide Clear and Specific Feedback: Vague feedback can confuse and demotivate. It is crucial to be clear and specific about what needs to change and how, providing actionable advice rather than generic comments."
+                    },
+                    {
+                        "text": "Eliminate Sarcasm and Mockery: Using a sarcastic tone or mocking employees can undermine trust and respect. Feedback should be straightforward and sincere to effectively guide and support."
+                    },
+                    {
+                        "text": "Engage, Don't Be Indifferent: Showing indifference towards employees' challenges can lead to a lack of engagement and a decrease in performance. A supportive and involved approach is necessary for effective leadership and team growth"
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/df53d3ae-233a-4886-baa5-38339685eaea_How+to+not+give+feedback+in+5+ways.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "FRDwOg",
+                "bubble_id": "1713519019731x315654932418789400"
+            },
+            {
+                "_id": "67234e922078e5f26b885d17",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/5b3bfaa4-3669-43d2-ada2-a83131256697_8Cs%20you%20need.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/5b3bfaa4-3669-43d2-ada2-a83131256697_8Cs%20you%20need.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/5b3bfaa4-3669-43d2-ada2-a83131256697_8Cs%20you%20need.png"
+                },
+                "title": "8 Cs you need to build a team from scratch",
+                "description": "This resource is an essential guide for business owners and managers focused on crafting high-performing teams. Authored by Rajiv Talreja, this resource draws from his 15 years of experience to outline a systematic approach for team development, emphasizing the importance of each component in building a cohesive and effective team. The guide provides practical insights into the foundational elements necessary for establishing strong teams that are aligned with the organization's goals and culture.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Clarity of Roles: Ensure each team member understands their specific responsibilities and expected outcomes."
+                    },
+                    {
+                        "text": "Connection Among Team Members: Foster a team environment where members are bonded and communicate openly to enhance collaboration."
+                    },
+                    {
+                        "text": "Co-Creation of Goals: Involve the team in setting goals to ensure alignment and commitment to the business objectives."
+                    },
+                    {
+                        "text": "Competence Development: Continually develop team members’ skills and knowledge to boost productivity and performance."
+                    },
+                    {
+                        "text": "Cultural Balance: Establish a workplace culture that balances professionalism with personal respect and recognition, promoting both productivity and satisfaction."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/2e9248ee-4f7a-4eb7-96e8-a9d7b1185fa6_8+Cs+you+need+to+build+a+team+from+scratch.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "LiGfOp",
+                "bubble_id": "1713519129411x392144989448568800"
+            },
+            {
+                "_id": "67234f0d2078e5f26b885d18",
+                "coverImage": {
+                    "original": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/original/resources/cover-image/9ee948bd-4271-4c50-80d3-5659aa95aa7f_5%20strategies.png",
+                    "thumbnail": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/thumbnails/resources/cover-image/9ee948bd-4271-4c50-80d3-5659aa95aa7f_5%20strategies.png",
+                    "compressed": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/images/compressed/resources/cover-image/9ee948bd-4271-4c50-80d3-5659aa95aa7f_5%20strategies.png"
+                },
+                "title": "5 Strategies to Expand Business",
+                "description": "This resource outlines five strategic methods to scale and expand business operations effectively. It provides insights into leveraging different growth modalities, from geographical expansion to diversification and strategic partnerships.",
+                "fileType": "PDF",
+                "isDisplayOption": "",
+                "keyTakeaways": [
+                    {
+                        "text": "Explore Geographical Growth: Expand your business footprint physically and digitally."
+                    },
+                    {
+                        "text": "Diversify Offerings: Introduce new products to attract different customer segments."
+                    },
+                    {
+                        "text": "Pursue Acquisitions: Buy smaller competitors to increase market share."
+                    },
+                    {
+                        "text": "Form Mergers: Collaborate with complementary businesses for mutual growth."
+                    },
+                    {
+                        "text": "Consider Sell-Outs: Sell your business strategically to maximize profit and reinvestment opportunities."
+                    }
+                ],
+                "file": "https://qlone-api-uploads.s3.ap-south-1.amazonaws.com/uploads/PDF/original/resources/resource-docs/0d1589c9-a24c-4918-86d1-8911c565089d_5+strategies+to+Expand+Business.pdf",
+                "bb_programName": "BSW",
+                "bb_unique_id": "cXEiBf",
+                "bubble_id": "1713521845250x728895147369824300"
+            }
+        ]
+    }
+}

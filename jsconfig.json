@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "baseUrl": "src",
+        "paths": {
+            "@feature/*": ["features/*"]
+        }
+    },
+    "include": ["src", "generateBuildVersion.js"]
+}

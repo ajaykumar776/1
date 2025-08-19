@@ -1,0 +1,10 @@
+
+<svg width="113" height="113" viewBox="0 0 113 113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="56.5" cy="56.5" r="56.5" fill="#F2F7FF"/>
+<path d="M73.8747 57.4584C73.8747 53.4334 77.1413 50.1667 81.1663 50.1667V47.2501C81.1663 35.5834 78.2497 32.6667 66.583 32.6667H37.4163C25.7497 32.6667 22.833 35.5834 22.833 47.2501V48.7084C26.858 48.7084 30.1247 51.9751 30.1247 56.0001C30.1247 60.0251 26.858 63.2917 22.833 63.2917V64.7501C22.833 76.4167 25.7497 79.3334 37.4163 79.3334H66.583C78.2497 79.3334 81.1663 76.4167 81.1663 64.7501C77.1413 64.7501 73.8747 61.4834 73.8747 57.4584Z" fill="#296FDC" stroke="white" stroke-width="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+<path d="M43.25 64.0208L60.75 46.5208L43.25 64.0208Z" fill="#296FDC"/>
+<path d="M43.25 64.0208L60.75 46.5208" stroke="white" stroke-width="2" strokeLinecap="round" strokeLinejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M60.7343 64.0208H60.7605H60.7343Z" fill="#296FDC"/>
+<path d="M60.7343 64.0208H60.7605" stroke="white" stroke-width="3" strokeLinecap="round" strokeLinejoin="round"/>
+<path d="M43.2343 47.9791H43.2605" stroke="white" stroke-width="3" strokeLinecap="round" strokeLinejoin="round"/>
+</svg>

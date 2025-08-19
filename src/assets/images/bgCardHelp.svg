@@ -1,0 +1,28 @@
+<svg width="359" height="162" viewBox="0 0 359 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1434_10264)">
+<g filter="url(#filter0_d_1434_10264)">
+<rect width="359" height="162" rx="8" fill="white"/>
+<rect x="0.5" y="0.5" width="358" height="161" rx="7.5" stroke="#EBEBEB"/>
+</g>
+<circle opacity="0.12" cx="367.5" cy="-102.5" r="125.5" stroke="url(#paint0_linear_1434_10264)" stroke-width="111"/>
+</g>
+<defs>
+<filter id="filter0_d_1434_10264" x="-90" y="-45" width="539" height="342" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="10" operator="erode" in="SourceAlpha" result="effect1_dropShadow_1434_10264"/>
+<feOffset dy="45"/>
+<feGaussianBlur stdDeviation="50"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.02 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1434_10264"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1434_10264" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1434_10264" x1="313.5" y1="-119" x2="392" y2="279.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C8DCFF"/>
+<stop offset="0.524364" stop-color="#4A82E2"/>
+</linearGradient>
+<clipPath id="clip0_1434_10264">
+<rect width="359" height="162" rx="8" fill="white"/>
+</clipPath>
+</defs>
+</svg>

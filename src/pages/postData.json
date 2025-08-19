@@ -1,0 +1,44 @@
+{
+  "event": {
+    "videoLink": true,
+    "workbookLink": true,
+    "eventLink": true,
+    "program_schedule": [
+      {
+        "id": 1,
+        "day": "Day 1",
+        "date": "2025-11-10",
+        "start_time": "10:00",
+        "end_time" : "18:00"
+      },
+      {
+        "id": 2,
+        "day": "Day 2",
+        "date": "2025-11-11",
+        "start_time": "10:00",
+        "end_time" : "18:00"
+      },
+      {
+        "id": 3,
+        "day": "Day 3",
+        "date": "2025-11-12",
+        "start_time": "10:00",
+        "end_time" : "18:00"
+      }
+    ]
+  },
+  "gap": {
+    "display": true,
+    "title": "GAP",
+    "pricingData" : {
+      "totalAmount": 99999,
+      "deposit": 14750,
+      "gst": "+ GST",
+      "buttonLabel": "Pay"
+    }
+  },
+  "mba": {
+    "display": true,
+    "title": "GAP"
+  }
+}
